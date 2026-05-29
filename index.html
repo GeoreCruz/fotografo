@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Isaque Silveira Fotógrafo — Especialista em casamentos, aniversários e eventos. Capturando momentos que duram para sempre com emoção e arte." />
+  <title>Isaque Silveira Fotógrafo — Casamentos, Aniversários & Eventos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">ISAQUE SILVEIRA<span>.</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+      <li><a href="#sobre" class="nav-link">Sobre</a></li>
+      <li><a href="#servicos" class="nav-link">Serviços</a></li>
+      <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+      <li><a href="#contato" class="nav-link nav-cta">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Fotografia de casamento" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Fotógrafo Profissional</p>
+      <h1 class="hero-title">
+        <span class="hero-line reveal-up" style="--delay:0.1s">Momentos</span>
+        <span class="hero-line reveal-up italic" style="--delay:0.25s">Eternos</span>
+        <span class="hero-line reveal-up" style="--delay:0.4s">em Foco</span>
+      </h1>
+      <p class="hero-sub reveal-up" style="--delay:0.55s">Casamentos · Aniversários · Eventos</p>
+      <div class="hero-actions reveal-up" style="--delay:0.7s">
+        <a href="#portfolio" class="btn btn-primary" id="hero-portfolio-btn">Ver Portfólio</a>
+        <a href="#contato" class="btn btn-outline" id="hero-contact-btn">Agendar Sessão</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-ring">
+        <svg viewBox="0 0 120 120" class="badge-svg">
+          <defs>
+            <path id="circlePath" d="M 60,60 m -40,0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0"/>
+          </defs>
+          <text class="badge-text">
+            <textPath href="#circlePath">✦ FOTÓGRAFO PROFISSIONAL ✦ DESDE 2018 ✦ </textPath>
+          </text>
+        </svg>
+        <span class="badge-icon">📷</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTADOR ===== -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-number" data-target="350">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Casamentos</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="800">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Eventos</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="6">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Anos de Experiência</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+        <p class="stat-label">Clientes Satisfeitos</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-header reveal-up">
+      <p class="section-tag">Portfólio</p>
+      <h2 class="section-title">Histórias que <em>Contamos</em></h2>
+      <p class="section-sub">Cada foto é uma emoção preservada para sempre</p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="portfolio-filters reveal-up">
+      <button class="filter-btn active" data-filter="all" id="filter-all">Todos</button>
+      <button class="filter-btn" data-filter="casamento" id="filter-casamento">Casamentos</button>
+      <button class="filter-btn" data-filter="aniversario" id="filter-aniversario">Aniversários</button>
+      <button class="filter-btn" data-filter="evento" id="filter-evento">Eventos</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+      <div class="portfolio-item large" data-category="casamento">
+        <img src="images/wedding.png" alt="Casamento romântico" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Casamento</span>
+          <h3>Ana & Pedro</h3>
+          <p>Um dia mágico em Gramado</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="aniversario">
+        <img src="images/birthday.png" alt="Aniversário elegante" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Aniversário</span>
+          <h3>15 Anos da Valentina</h3>
+          <p>Uma noite inesquecível</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="evento">
+        <img src="images/portfolio2.png" alt="Evento corporativo" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Evento</span>
+          <h3>Gala Corporativa</h3>
+          <p>Elegância e exclusividade</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="casamento">
+        <img src="images/portfolio1.png" alt="Retrato de casamento" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Casamento</span>
+          <h3>Retrato Nupcial</h3>
+          <p>Beleza em cada detalhe</p>
+        </div>
+      </div>
+      <div class="portfolio-item large" data-category="evento">
+        <img src="images/hero.png" alt="Grande evento" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Evento</span>
+          <h3>Festival de Verão</h3>
+          <p>Momentos vibrantes e únicos</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="aniversario">
+        <img src="images/birthday.png" alt="Festa de aniversário" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat">Aniversário</span>
+          <h3>Bodas de Prata</h3>
+          <p>25 anos de amor celebrado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-container">
+      <div class="sobre-visual reveal-left">
+        <div class="sobre-img-wrap">
+          <img src="images/wedding.png" alt="Isaque Silveira Fotógrafo" />
+          <div class="sobre-img-accent"></div>
+        </div>
+        <div class="sobre-quote-card">
+          <span class="quote-icon">"</span>
+          <p>A fotografia é a única linguagem que pode ser entendida em qualquer parte do mundo</p>
+        </div>
+      </div>
+      <div class="sobre-content reveal-right">
+        <p class="section-tag">Sobre Mim</p>
+        <h2 class="section-title">Olá, sou <em>Isaque Silveira</em></h2>
+        <p class="sobre-text">
+          Com mais de 6 anos de experiência, sou especialista em capturar a essência dos momentos mais especiais da sua vida. Cada casamento, cada aniversário, cada evento — é uma história única que merece ser contada com emoção e arte.
+        </p>
+        <p class="sobre-text">
+          Meu trabalho vai além de tirar fotos: eu crio memórias que durarão gerações. Com equipamento profissional de última geração e um olhar artístico apurado, garanto que cada imagem carregue a emoção do momento vivido.
+        </p>
+        <div class="sobre-tags">
+          <span class="tag">📸 Canon EOS R5</span>
+          <span class="tag">✨ Edição Premium</span>
+          <span class="tag">🏆 Premiado 2024</span>
+          <span class="tag">💛 + de 350 Casamentos</span>
+        </div>
+        <a href="#contato" class="btn btn-primary" id="sobre-contact-btn">Vamos Conversar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section class="servicos" id="servicos">
+    <div class="section-header reveal-up">
+      <p class="section-tag">Serviços</p>
+      <h2 class="section-title">Pacotes <em>Exclusivos</em></h2>
+      <p class="section-sub">Escolha o pacote perfeito para o seu momento especial</p>
+    </div>
+    <div class="servicos-grid">
+
+      <div class="servico-card reveal-up" style="--delay:0s" id="servico-casamento">
+        <div class="servico-icon">💍</div>
+        <div class="servico-badge">Mais Popular</div>
+        <h3>Casamentos</h3>
+        <p class="servico-desc">Cobertura completa do seu grande dia, do making of à festa. Entrega de álbum impresso e galeria digital.</p>
+        <ul class="servico-list">
+          <li>✓ Cobertura de 10 horas</li>
+          <li>✓ 2 Fotógrafos</li>
+          <li>✓ Álbum 30x30cm impresso</li>
+          <li>✓ Galeria online por 1 ano</li>
+          <li>✓ + de 500 fotos editadas</li>
+        </ul>
+        <a href="#contato" class="btn btn-primary" id="casamento-btn">Solicitar Orçamento</a>
+      </div>
+
+      <div class="servico-card reveal-up" style="--delay:0.15s" id="servico-aniversario">
+        <div class="servico-icon">🎉</div>
+        <h3>Aniversários</h3>
+        <p class="servico-desc">Capture cada sorriso, abraço e momento especial da sua festa com elegância e criatividade.</p>
+        <ul class="servico-list">
+          <li>✓ Cobertura de 6 horas</li>
+          <li>✓ 1 Fotógrafo</li>
+          <li>✓ Álbum digital premium</li>
+          <li>✓ + de 300 fotos editadas</li>
+          <li>✓ Entrega em 15 dias</li>
+        </ul>
+        <a href="#contato" class="btn btn-outline" id="aniversario-btn">Solicitar Orçamento</a>
+      </div>
+
+      <div class="servico-card reveal-up" style="--delay:0.3s" id="servico-evento">
+        <div class="servico-icon">🎊</div>
+        <h3>Eventos</h3>
+        <p class="servico-desc">Formaturas, eventos corporativos, festas temáticas e celebrações especiais com qualidade profissional.</p>
+        <ul class="servico-list">
+          <li>✓ Cobertura personalizada</li>
+          <li>✓ Entrega expressa opcional</li>
+          <li>✓ Fotos para redes sociais</li>
+          <li>✓ Contrato sob medida</li>
+          <li>✓ Backup garantido</li>
+        </ul>
+        <a href="#contato" class="btn btn-outline" id="evento-btn">Solicitar Orçamento</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== DEPOIMENTOS ===== -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="depo-bg-text">AMOR</div>
+    <div class="section-header reveal-up">
+      <p class="section-tag">Depoimentos</p>
+      <h2 class="section-title">O que dizem nossos <em>Clientes</em></h2>
+    </div>
+    <div class="depo-slider" id="depoSlider">
+      <div class="depo-track" id="depoTrack">
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"O Isaque Silveira capturou cada detalhe do nosso casamento com uma sensibilidade incrível. As fotos ficaram ainda mais lindas do que imaginávamos. Superou todas as nossas expectativas!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">A</div>
+            <div>
+              <strong>Ana Carolina & Pedro</strong>
+              <span>Casamento — Março 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Contratei o Isaque Silveira para o aniversário de 15 anos da minha filha e foi a melhor decisão. Ele tem um talento especial para fazer as pessoas se sentirem à vontade na frente da câmera."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">M</div>
+            <div>
+              <strong>Márcia Oliveira</strong>
+              <span>Aniversário — Janeiro 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Profissional exemplar! Pontual, discreto e com um olhar artístico único. As fotos do nosso evento corporativo ficaram perfeitas. Já agendei para o próximo ano!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">R</div>
+            <div>
+              <strong>Ricardo Mendonça</strong>
+              <span>Evento Corporativo — Julho 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Renovamos nossas alianças no nosso 25° aniversário e o Isaque Silveira registrou tudo de forma emocionante. Choramos olhando as fotos — da melhor forma possível!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">L</div>
+            <div>
+              <strong>Lúcia & Carlos Ferreira</strong>
+              <span>Bodas de Prata — Outubro 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 5 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Contratamos o Isaque Silveira para o nosso casamento na praia e ele capturou cada momento com uma leveza incrível. As fotos parecem saídas de revista! Recomendo de olhos fechados."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">J</div>
+            <div>
+              <strong>Juliana & Rafael Costa</strong>
+              <span>Casamento — Dezembro 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 6 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"O aniversário de 50 anos do meu marido ficou registrado de um jeito que jamais esperávamos. Cada detalhe, cada abraço, cada sorriso capturado com perfeição. Muito obrigada, Isaque!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">F</div>
+            <div>
+              <strong>Fernanda Almeida</strong>
+              <span>Aniversário — Fevereiro 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 7 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Realizamos nossa formatura dos sonhos e o Isaque Silveira foi fundamental para isso. Atencioso, criativo e extremamente profissional. As fotos são um tesouro para toda a vida!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">B</div>
+            <div>
+              <strong>Beatriz Nascimento</strong>
+              <span>Formatura — Novembro 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 8 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Utilizamos o trabalho do Isaque no nosso evento de lançamento de produto. As fotos transmitem exatamente a energia que queríamos passar. Parceiro de confiança para todos os nossos próximos eventos!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">G</div>
+            <div>
+              <strong>Grupo Viva Eventos</strong>
+              <span>Evento Corporativo — Agosto 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 9 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Minha filha ficou encantada com as fotos do seu 15 anos! O Isaque Silveira soube capturar a personalidade dela em cada clique. Um profissional que vai muito além do esperado. Vale cada centavo!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">P</div>
+            <div>
+              <strong>Patrícia Gonçalves</strong>
+              <span>15 Anos — Maio 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOIMENTO 10 — edite aqui -->
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Tivemos um chá de bebê lindo e o Isaque registrou cada momento com delicadeza e cuidado. As fotos ficaram com uma luz e uma emoção únicas. Já contratamos para o batizado também!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">T</div>
+            <div>
+              <strong>Thais & Bruno Rocha</strong>
+              <span>Chá de Bebê — Abril 2025</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="depo-controls">
+        <button class="depo-btn" id="depoPrev" aria-label="Anterior">&#8592;</button>
+        <div class="depo-dots" id="depoDots"></div>
+        <button class="depo-btn" id="depoNext" aria-label="Próximo">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="contato" id="contato">
+    <div class="contato-container">
+      <div class="contato-info reveal-left">
+        <p class="section-tag">Contato</p>
+        <h2 class="section-title">Vamos criar<br><em>memórias juntos?</em></h2>
+        <p class="contato-sub">Entre em contato e vamos conversar sobre o seu evento especial. Respondo em até 24 horas!</p>
+        <div class="contato-details">
+          <a href="https://wa.me/5511999999999" class="contato-item" id="whatsapp-link" target="_blank" rel="noopener">
+            <span class="contato-icon">📱</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>(11) 99999-9999</span>
+            </div>
+          </a>
+          <a href="mailto:isaque@fotografo.com" class="contato-item" id="email-link">
+            <span class="contato-icon">📧</span>
+            <div>
+              <strong>E-mail</strong>
+              <span>isaque@fotografo.com</span>
+            </div>
+          </a>
+          <div class="contato-item">
+            <span class="contato-icon">📍</span>
+            <div>
+              <strong>Localização</strong>
+              <span>São Paulo — SP</span>
+            </div>
+          </div>
+          <div class="contato-social">
+            <a href="#" class="social-btn" id="instagram-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-btn" id="facebook-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contato-form reveal-right" id="contatoForm" novalidate>
+        <div class="form-group">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Maria Silva" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="maria@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="telefone">WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" />
+        </div>
+        <div class="form-group">
+          <label for="tipo">Tipo de Evento</label>
+          <select id="tipo" name="tipo" required>
+            <option value="" disabled selected>Selecione o evento</option>
+            <option value="casamento">💍 Casamento</option>
+            <option value="aniversario">🎉 Aniversário</option>
+            <option value="evento">🎊 Evento Corporativo</option>
+            <option value="outro">📷 Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="data">Data do Evento</label>
+          <input type="date" id="data" name="data" />
+        </div>
+        <div class="form-group full">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre o seu evento especial..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+          <span>Enviar Mensagem</span>
+          <span class="btn-arrow">→</span>
+        </button>
+        <div class="form-success" id="formSuccess">
+          ✅ Mensagem enviada! Retornarei em breve.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="#hero" class="footer-logo">ISAQUE SILVEIRA<span>.</span></a>
+      <p class="footer-tagline">Capturando momentos que duram para sempre</p>
+      <nav class="footer-nav">
+        <a href="#portfolio">Portfólio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p class="footer-copy">© 2024 Isaque Silveira Fotógrafo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
